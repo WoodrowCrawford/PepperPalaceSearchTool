@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/woody/Documents/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/PepperPalaceSearchToolAPI.csproj": {}
+    "/Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/PepperPalaceSearchToolAPI.csproj": {}
   },
   "projects": {
-    "/Users/woody/Documents/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/PepperPalaceSearchToolAPI.csproj": {
+    "/Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/PepperPalaceSearchToolAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/woody/Documents/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/PepperPalaceSearchToolAPI.csproj",
+        "projectUniqueName": "/Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/PepperPalaceSearchToolAPI.csproj",
         "projectName": "PepperPalaceSearchToolAPI",
-        "projectPath": "/Users/woody/Documents/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/PepperPalaceSearchToolAPI.csproj",
+        "projectPath": "/Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/PepperPalaceSearchToolAPI.csproj",
         "packagesPath": "/Users/woody/.nuget/packages/",
-        "outputPath": "/Users/woody/Documents/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/obj/",
+        "outputPath": "/Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/woody/.nuget/NuGet/NuGet.Config"
@@ -24,6 +24,7 @@
         },
         "frameworks": {
           "net10.0": {
+            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -38,10 +39,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
@@ -55,6 +57,10 @@
             "Microsoft.EntityFrameworkCore.Design": {
               "target": "Package",
               "version": "[9.0.15, )"
+            },
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[2.6.1, )"
             },
             "Pomelo.EntityFrameworkCore.MySql": {
               "target": "Package",
@@ -84,7 +90,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/Users/woody/Library/Application Support/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
