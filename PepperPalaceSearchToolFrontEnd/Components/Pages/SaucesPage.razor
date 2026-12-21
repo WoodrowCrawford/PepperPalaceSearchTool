@@ -1,0 +1,51 @@
+@page "/"
+@using System
+@using System.Diagnostics
+@rendermode InteractiveServer
+@inject HttpClient Http
+
+
+<PageTitle>Sauces</PageTitle>
+
+<h1 id="pick-a-sauce">Pick a Sauce</h1>
+
+<form>
+    <input type="text" id="search" placeholder="Search sauces...">
+    <button type="submit" class="search-button">Search</button>
+</form>
+
+<h2>Search Results</h2>
+
+@if (apiResponse is null)
+{
+    <p>Calling API...</p>
+}
+else
+{
+    <pre>@apiResponse</pre>
+}
+
+
+@code
+{
+    private string? apiResponse;
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            using var response = await Http.GetAsync("api/Food");
+            var body = await response.Content.ReadAsStringAsync();
+            apiResponse = $"GET {response.RequestMessage?.RequestUri}\nHTTP {(int)response.StatusCode} ({response.StatusCode})\n{body}";
+        }
+        catch (HttpRequestException ex)
+        {
+            apiResponse = $"Request failed: {ex.Message}";
+        }
+    }
+}
+
+
+<!-- Show the main page here, it should have all the list of sauces and clicking each one should navigate to the details page -->
+<!-- They should also have a search function that returns-->
+
+@* return a list of sauces from the database from the api folder *@

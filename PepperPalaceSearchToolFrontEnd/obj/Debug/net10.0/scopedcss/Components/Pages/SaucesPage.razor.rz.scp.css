@@ -1,0 +1,36 @@
+#pick-a-sauce[b-h9kd1azhj1] {
+  font-size: 5em;
+  font-weight: bold;
+  margin-bottom: 1em;
+  color: #db0808;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#search[b-h9kd1azhj1] {
+  width: 90%;
+  padding: 1em;
+  font-size: 1.5em;
+  margin-bottom: 1em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.search-button[b-h9kd1azhj1] {
+  width: 10%;
+  height: 3em;
+  padding: 1em;
+  font-size: 1.5em;
+  margin-bottom: 1em;
+  border: none;
+  border-radius: 4px;
+  background-color: #db0808;
+  color: white;
+  cursor: pointer;
+  text-align: center;
+}
+
+.search-button:hover[b-h9kd1azhj1] {
+  background-color: #b00606;
+}
+
