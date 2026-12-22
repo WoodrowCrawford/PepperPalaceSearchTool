@@ -16,6 +16,8 @@ namespace PepperPalaceSearchToolAPI.Controllers
             _foodService = foodService;
         }
 
+
+
         // This endpoint will return a list of all foods in the database.
         [HttpGet]
         public async Task<ActionResult<IReadOnlyList<FoodModel>>> GetFoods()
@@ -39,7 +41,8 @@ namespace PepperPalaceSearchToolAPI.Controllers
         }
 
 
-        [HttpGet("search")]
+        // This endpoint will return a list of foods that match the name
+        [HttpGet("searchByName")]
         public async Task<ActionResult<IReadOnlyList<FoodModel>>> SearchFoods([FromQuery] string name)
         {
             var foods = await _foodService.SearchFoodsAsync(name);

@@ -33,7 +33,7 @@ namespace PepperPalaceSearchToolAPI.Controllers
 
 
         // This endpoint will return a list of all sauces in the database.
-        [HttpGet("all")]
+        [HttpGet]
         public async Task<ActionResult<IEnumerable<SauceDto>?>> GetSauces()
         {
             var sauces = await _sauceService.GetSaucesAsync();

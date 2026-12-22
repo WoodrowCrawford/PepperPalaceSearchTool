@@ -21,19 +21,18 @@ public class PepperPalaceContext: DbContext
     // This method will configure the model builder to use the correct table names and column names for the models.
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-        // Configure the SaucePairingsModel to have a composite key of SauceId and FoodId
         modelBuilder.Entity<SaucePairingsModel>().HasKey(sp => new { sp.SauceId, sp.FoodId });
         modelBuilder.Entity<SauceModel>().HasKey(s => s.SauceId);
         modelBuilder.Entity<FoodModel>().HasKey(f => f.FoodId);
 
-        //convert the SauceTypeEnum and HeatLevelEnum to strings in the database
+        modelBuilder.Entity<SauceModel>().ToTable("sauce");
+        modelBuilder.Entity<FoodModel>().ToTable("food");
+        modelBuilder.Entity<SaucePairingsModel>().ToTable("sauce_pairings");
+
         modelBuilder.Entity<SauceModel>().Property(s => s.SauceType).HasConversion<string>();
-        
-        //convert the HeatLevelEnum to a string in the database, replacing underscores with hyphens
-        modelBuilder.Entity<SauceModel>().Property(s => s.HeatLevel).HasConversion(v => v.ToString().Replace("_", "-"),
-         v => (SauceModel.HeatLevelEnum)Enum.Parse(typeof(SauceModel.HeatLevelEnum), v.Replace("-", "_")));
-
-
+    
+        modelBuilder.Entity<SauceModel>().Property(s => s.HeatLevel).HasConversion(
+        v => v.ToString().Replace("_", "-"),
+        v => (SauceModel.HeatLevelEnum)Enum.Parse(typeof(SauceModel.HeatLevelEnum), v.Replace("-", "_")));
     }
-
 }
