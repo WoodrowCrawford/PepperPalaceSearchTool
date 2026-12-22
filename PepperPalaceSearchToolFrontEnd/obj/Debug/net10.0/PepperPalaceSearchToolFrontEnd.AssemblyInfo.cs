@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PepperPalaceSearchToolFrontEnd")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2be157787fecfc30d5abaac99301b6f21f370f8e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+219b53029b840e7928d61ab838cd5ec4d8ad9b5a")]
 [assembly: System.Reflection.AssemblyProductAttribute("PepperPalaceSearchToolFrontEnd")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PepperPalaceSearchToolFrontEnd")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

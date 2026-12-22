@@ -33,7 +33,8 @@ else
     {
         try
         {
-            using var response = await Http.GetAsync("api/Food");
+            //TODO: figure out why local machine calls stuff that isnt from the api server
+            using var response = await Http.GetAsync("api/SaucePairings");
             var body = await response.Content.ReadAsStringAsync();
             apiResponse = $"GET {response.RequestMessage?.RequestUri}\nHTTP {(int)response.StatusCode} ({response.StatusCode})\n{body}";
         }
