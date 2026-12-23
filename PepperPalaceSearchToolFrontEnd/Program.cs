@@ -8,7 +8,7 @@ builder.Services.AddRazorComponents()
 
 builder.Services.AddScoped(ctx => new HttpClient
 {
-    BaseAddress = new Uri("https://pepper-palace-api-gya0b3cbgwhchjce.westus3-01.azurewebsites.net/")
+    BaseAddress = new Uri("https://localhost:7252/")
 });
 
 var app = builder.Build();

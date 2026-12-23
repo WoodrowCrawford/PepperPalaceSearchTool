@@ -124,7 +124,6 @@
 /Users/woody/Documents/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 /Users/woody/Documents/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 /Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/bin/Debug/net10.0/PepperPalaceSearchToolAPI.staticwebassets.endpoints.json
-/Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/bin/Debug/net10.0/appsettings.json
 /Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/bin/Debug/net10.0/PepperPalaceSearchToolAPI
 /Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/bin/Debug/net10.0/PepperPalaceSearchToolAPI.deps.json
 /Users/woody/GithubGames/DotNetApplications/PepperPalaceSearchTool/PepperPalaceSearchToolAPI/bin/Debug/net10.0/PepperPalaceSearchToolAPI.runtimeconfig.json

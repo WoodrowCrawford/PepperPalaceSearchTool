@@ -11,7 +11,7 @@ namespace PepperPalaceSearchToolAPI.Controllers
         //A private readonly used to get a reference to the SauceService class
         private readonly SauceService _sauceService;
 
-        
+
         public SauceController(SauceService sauceService)
         {
             _sauceService = sauceService;
@@ -27,8 +27,8 @@ namespace PepperPalaceSearchToolAPI.Controllers
             {
                 return NotFound("Sauce not found.");
             }
-            
-            return Ok($" Sauce name:{sauce.SauceName}, Sauce type:{sauce.SauceType}, Heat level:{sauce.HeatLevel}");
+
+            return Ok(sauce);
         }
 
 
@@ -43,11 +43,11 @@ namespace PepperPalaceSearchToolAPI.Controllers
                 return NotFound("No sauces found.");
             }
 
-            return Ok(sauces.Select(s => $" Sauce name:{s.SauceName}, Sauce type:{s.SauceType}, Heat level:{s.HeatLevel}"));
+            return Ok(sauces);
         }
 
 
-        
+
 
         // This endpoint will return a list of sauces that match the sauce type
         [HttpGet("searchBySauceType")]
@@ -84,7 +84,7 @@ namespace PepperPalaceSearchToolAPI.Controllers
 
             return Ok(sauces.Select(s => $" Sauce name:{s.SauceName}"));
         }
-    
+
     }
 
 }
