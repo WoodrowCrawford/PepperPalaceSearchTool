@@ -58,6 +58,10 @@
               "target": "Package",
               "version": "[9.0.15, )"
             },
+            "Microsoft.OpenApi": {
+              "target": "Package",
+              "version": "[2.7.5, )"
+            },
             "MySqlConnector": {
               "target": "Package",
               "version": "[2.6.1, )"

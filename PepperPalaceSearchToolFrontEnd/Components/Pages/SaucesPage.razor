@@ -1,13 +1,17 @@
 @page "/"
 @using System
 @using System.Diagnostics
+@using System.Text.Json.Serialization
 @rendermode InteractiveServer
 @inject HttpClient Http
 
 
+
+
+
 <PageTitle>Sauces</PageTitle>
 
-<h1 id="pick-a-sauce">Pick a Sauce</h1>
+<h1 id="pick-a-sauce">Search sauces</h1>
 
 <form @onsubmit="Search">
     <input type="text" id="search" placeholder="Search sauces..." @bind="searchTerm" />
@@ -17,25 +21,40 @@
 
 <h2>Search Results</h2>
 
+<li>
+    @foreach (var sauce in SauceItems)
+    {
+        <li><a href="@sauce">@sauce</a></li>
+    }
+</li>
+
 
 @code
 {
-
     private string searchTerm { get; set; } = "";
+    private List<string> SauceItems { get; set; } = new List<string>();
+
     private async Task Search()
     {
         Debug.WriteLine(searchTerm);
-    
+
         //we need to go through the list of sauces in the database and filter them based on the search term
         List<Sauce> sauces = await Http.GetFromJsonAsync<List<Sauce>>("api/Sauce") ?? new List<Sauce>();
-        
 
-        foreach (Sauce sauce in sauces.Where(s => s.SauceName.Contains(searchTerm, StringComparison.OrdinalIgnoreCase)))
-        {
-            Console.WriteLine($"Sauce: {sauce.SauceName}");
-        }
-        Console.WriteLine("Search completed.");
+
+        // Filter the sauces based on the search term
+        SauceItems = sauces
+            .Where(s => s.SauceName.Contains(searchTerm, StringComparison.OrdinalIgnoreCase))
+            .Select(s => s.SauceName)
+            .ToList();
+
+        // Print the filtered sauces to the console for debugging purposes
+        Console.WriteLine(string.Join(", ", SauceItems));
+
     }
+
+
+
 
     private class Sauce
     {
@@ -44,6 +63,11 @@
         public string SauceType { get; set; } = "";
         public string HeatLevel { get; set; } = "";
     }
+
+
 }
+
+
+
 
 
